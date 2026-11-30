@@ -355,7 +355,8 @@ Examples might include:
 - `Indicator`;
 - `Learning Outcome`;
 - `Knowledge Objective`;
-- `Skills Objective`; or
+- `Skills Objective`;
+- `Attitudes and Values Objective` (used in Rwanda P1–P3 mathematics); or
 - another curriculum-specific leaf/standard role.
 
 When the field is omitted, selection falls back to leaf SFIs whose normalized type is
