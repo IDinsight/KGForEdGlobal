@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd -P . && here=$PWD && cd -L '/Users/tzz/Projects/private/idi/KGForEdGlobal' && bound=$PWD && cd -P . && [ \"$PWD\" = \"$bound\" ] && case \"$here/\" in \"${bound%/}/\"*) exec node \"./.standards/bin/hook.mjs\" stop ;; esac; echo 'STANDARDS: run standards install in this checkout and review /hooks.' >&2; exit 1",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+}
